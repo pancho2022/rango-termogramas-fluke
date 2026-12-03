@@ -70,7 +70,7 @@ En 90 imágenes de la aleta, la mínima, la máxima y el punto central coincidie
 
 ## Créditos
 
-El formato `.IS2` se interpretó con ayuda del repositorio abierto [Fluke-Thermal-Reader_Python](https://github.com/LoriGH25/Fluke-Thermal-Reader_Python) (licencia MIT). El código se escribió con apoyo del asistente Claude (Anthropic). Los videos del trabajo se montaron en DaVinci Resolve.
+El formato `.IS2` se interpretó con ayuda del repositorio abierto [Fluke-Thermal-Reader_Python](https://github.com/LoriGH25/Fluke-Thermal-Reader_Python) (licencia MIT). Los videos del trabajo se montaron en DaVinci Resolve.
 
 ## Licencia
 
