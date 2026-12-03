@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.IS2
+*.is2
+*.IS3
+*.is3
+*.mp4
+*.mov
+rango_*.csv
+rango_*.txt
